@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f5d7a6"/>
+      <stop offset="1" stop-color="#f2b138"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="30" ry="30" fill="url(#bg)"/>
+  <rect x="50" y="70" width="300" height="140" rx="20" ry="20" fill="#fff" opacity="0.95"/>
+  <circle cx="150" cy="140" r="42" fill="#f8fafc" stroke="#d97706" stroke-width="10"/>
+  <path d="M120 138c0-14 15-22 30-22s30 9 30 22" fill="none" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+  <path d="M103 155h94" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+  <path d="M78 80c0 20 18 26 26 26s26-8 26-26" fill="#fff" stroke="#d97706" stroke-width="10"/>
+  <path d="M274 80c0 20 18 26 26 26s26-8 26-26" fill="#fff" stroke="#d97706" stroke-width="10"/>
+  <path d="M70 180l18-70" stroke="#d97706" stroke-width="12" stroke-linecap="round"/>
+  <path d="M90 180l18-70" stroke="#d97706" stroke-width="12" stroke-linecap="round"/>
+  <path d="M310 180l-18-70" stroke="#d97706" stroke-width="12" stroke-linecap="round"/>
+  <path d="M290 180l-18-70" stroke="#d97706" stroke-width="12" stroke-linecap="round"/>
+  <path d="M160 40c10 0 18 6 18 15s-8 15-18 15-18-6-18-15 8-15 18-15z" fill="#f97316" opacity="0.9"/>
+  <path d="M175 45c0 8-4 15-10 15s-10-7-10-15" fill="none" stroke="#fdba74" stroke-width="8"/>
+  <path d="M160 20c8 0 14 6 14 14s-6 14-14 14-14-6-14-14 6-14 14-14z" fill="#fef3c7" opacity="0.9"/>
+</svg>
